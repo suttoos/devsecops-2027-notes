@@ -1,1 +1,1 @@
-# DevSecOps 2027 notes
+# DevSecOps 2027 notes -
